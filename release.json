@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "source": "6dd177cd98e3a81d99bfe1c253043c7f21899467",
+  "sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "catalog.json": "87f6e67e1d979cf5674ad070a4313ebb13390b4d1dd477e20448fc587645dd01",
+    "games/g001-subnet-market/archive.js": "d9fca76db8ee5f4814f663ad5107166da342b55d57c1d12585dcc7f26a0f78f2",
+    "games/g001-subnet-market/assets/burn.webp": "34636d516dbb9e641372c8e5472c1c6f77f9e5d64c2edd63e80438c225c625f5",
+    "games/g001-subnet-market/assets/mask.webp": "67878bafb0a84eb385cf838d7e248c54a27984f0ca8dc615454b34cf14fbb2f9",
+    "games/g001-subnet-market/assets/sea.webp": "9a5c486fd540056a1060511f60624dd5d2f689a8c55515a219a53e6564bf0bb0",
+    "games/g001-subnet-market/assets/sun.webp": "8dbb73be0d0022c19a2056485a4d16b58eb7275bd50f4dd599e28768f56cb062",
+    "games/g001-subnet-market/index.html": "25703a90abffcbbb36bc31f17b4a9e3c4af6e46551932b5b8125e0998a4754fb",
+    "games/g001-subnet-market/motion.js": "3021631c418addcb6ba9d622b83ea4b8c87193e182658404144998d93df67585",
+    "games/g001-subnet-market/stage.css": "5c211365ffe99b9169a4ff2f560974983683f600929e554411d6343fe1502cf2",
+    "games/g001-subnet-market/stage.js": "d037509235423467fca71145fb8e7f8b6226e98855ed711eaf3a92d2a94ca02f",
+    "hall.css": "23c8378fb8950fd60227bffec98d65b3f0341d7bdc59483bdb50670184d4a7b8",
+    "index.html": "81fa73f3663a37b46000b98b57a7147f519a78ead0beda1a965a323fdc526c80"
+  }
+}
