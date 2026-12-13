@@ -39,8 +39,10 @@ def build(out, catalog):
             raise ValueError("Incomplete game")
         features.append((SITE / "feature.html").read_text(encoding="utf8").format(
             **{key: html.escape(val) for key, val in item.items()}))
+    cover = html.escape(catalog[0]["entry"] + "assets/" + catalog[0]["cover"]) if catalog else ""
+    preload = f'<link rel="preload" as="image" href="{cover}" fetchpriority="high">' if cover else ""
     (out / "index.html").write_text((SITE / "index.html").read_text(encoding="utf8")
-                                    .replace("<!--CATALOG-->", "".join(features)), encoding="utf8")
+                                    .replace("<!--COVER-->", preload).replace("<!--CATALOG-->", "".join(features)), encoding="utf8")
     shutil.copyfile(SITE / "hall.css", out / "hall.css")
     (out / ".nojekyll").touch()
     write_json(out / "catalog.json", catalog)
