@@ -9,6 +9,10 @@
 
 使用 GOV、RES、ADR、DES、SPEC、EXP、PLAN、HIST 前缀，分区内使用三位稳定编号；文件名采用 ASCII 小写主题。编号一旦分配不重复使用。每个目录有 README，新增文件时同步索引。正文使用 Markdown；公式、表格、接口清单允许，实际可执行代码归 engineering 或 simulation。二进制、运行输出全集和外部材料不默认入库。
 
+## 游戏需求包特别规则（ADR-002）
+
+每个游戏分配唯一 GNNN 编号、ASCII slug（如 g001-subnet-market）。在 docs/60-games/<slug>/ 建立带 README 的完整需求包，文件编号 GNNN-NN-topic.md，包内编号从 01 起。全局原则只写在 GOV/ADR/SPEC，局部产品要求只写在游戏包内；禁止将局部交互偏好偷偷升级成全局经济机制。游戏工程入口独立放 simulation/games/<slug>/，README 链接需求包而非复制。游戏新增、退役或改名须同步游戏索引与未来站点清单；已发布 slug 视为稳定 URL，变更需迁移/重定向策略。游戏需求状态 PROPOSED 不表示代码已实施。
+
 状态枚举：
 
 | 状态 | 意义 |

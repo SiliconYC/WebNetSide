@@ -8,9 +8,9 @@ A blockchain-based hackathon project.
 
 | 目录 | 唯一职责 |
 |---|---|
-| [docs/](docs/README.md) | 研究、设计决议、工程规格、实验记录与路线图的权威入口 |
+| [docs/](docs/README.md) | 研究、设计决议、工程规格、实验记录、路线图与各独立游戏需求包的权威入口 |
 | [engineering/](engineering/README.md) | 将来的共享机制内核、视频执行器、数据契约、真实业务适配器及测试 |
-| [simulation/](simulation/README.md) | 将来的 ABS、红队实验、结果导出及面向 GitHub Pages 的静态展示 |
+| [simulation/](simulation/README.md) | 将来的 ABS、红队实验、独立模拟游戏及多游戏 Pages 大厅 |
 
 先读 [文档索引](docs/README.md)、[当前决议](docs/20-design/ADR-001-current-scope.md)、[M1 规格](docs/30-specifications/SPEC-001-mechanism.md) 和 [实验结论](docs/40-experiments/EXP-001-m1-review.md)。本文不替代各目录 README。
 
@@ -21,4 +21,8 @@ A blockchain-based hackathon project.
 - 工程与仿真使用同一机制内核，不复制定价、验收、结算、排放规则。仿真中的隐藏真值不得流入机制接口。
 - 仓库为公开仓库。不得提交密钥、授权令牌、未获许可的原视频、账号级隐私数据、内部聊天或未经同意的材料。外部资料用版本固定链接和必要摘要。
 - 不将模拟结果描述为真实平台传播效果，不将计划描述为已经实现，不将实验通过描述为主网安全证明。
-- GitHub Pages 将来只发布 simulation 生成的公开静态产物，不以 docs 作为站点源，也不将工程/私有输入整体发布。当前没有站点和部署工作流。
+- GitHub Pages 规划为一个多游戏门户，而非一个仓库绑定一个游戏。大厅位于 simulation/site，各游戏独立位于 simulation/games/<slug>，发布路径为 games/<slug>/。只发布经筛选的公开产物；当前无站点和部署工作流。
+
+## 模拟游戏
+
+[游戏需求包索引](docs/60-games/README.md) · [多游戏架构决议](docs/20-design/ADR-002-multi-game-pages.md) · [G001 切片子网经营实验室](docs/60-games/g001-subnet-market/README.md)（需求基线，尚未实现）。
