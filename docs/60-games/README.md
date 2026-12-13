@@ -8,6 +8,6 @@
 
 | ID | 游戏 | 源码入口（预留） | 状态 |
 |---|---|---|---|
-| G001 | [切片子网经营实验室 / Clip Subnet Lab](g001-subnet-market/README.md) | [g001-subnet-market](../../simulation/games/g001-subnet-market/README.md) | PROPOSED，未实现 |
+| G001 | [切片子网经营实验室 / Clip Subnet Lab](g001-subnet-market/README.md) | [g001-subnet-market](../../simulation/games/g001-subnet-market/README.md) | PROPOSED，默认路演优先，未实现 |
 
 每个游戏目录独立编号 GNNN-NN，slug 采用 gNNN-topic，不随展示名称修改。加入第二个游戏只需增加独立需求包、源码目录及未来站点清单项；禁止将其他游戏逻辑塞入 G001。游戏内实验策略若与现行 SPEC 不同须显式标记沙盒，并另外审查，不能冒充标准机制。

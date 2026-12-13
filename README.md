@@ -25,4 +25,4 @@ A blockchain-based hackathon project.
 
 ## 模拟游戏
 
-[游戏需求包索引](docs/60-games/README.md) · [多游戏架构决议](docs/20-design/ADR-002-multi-game-pages.md) · [G001 切片子网经营实验室](docs/60-games/g001-subnet-market/README.md)（需求基线，尚未实现）。
+[游戏需求包索引](docs/60-games/README.md) · [多游戏架构决议](docs/20-design/ADR-002-multi-game-pages.md) · [G001 切片子网经营实验室](docs/60-games/g001-subnet-market/README.md)（需求 v0.2，默认五分钟路演，尚未实现）。

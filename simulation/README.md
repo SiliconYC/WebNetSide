@@ -15,7 +15,7 @@
 | [site/](site/README.md) | Pages 游戏大厅与静态产物组装，不含具体游戏算法 |
 | results/ | 本地生成的报告与 JSONL；精选脱敏公开快照 |
 
-游戏源码不放 site；独立游戏不得互相依赖。第一款游戏需求见 [G001](../docs/60-games/g001-subnet-market/README.md)。游戏可使用浏览器 Python worker 执行共享内核，或读取由其生成的确定性回放；不得用 JS 独立发明定价、奖励或随机结果。只读回放不是可操作的实时游戏。所有展示区分 SYNTHETIC、L2/L3 回放与 L1 观测。
+游戏源码不放 site；独立游戏不得互相依赖。第一款游戏需求见 [G001](../docs/60-games/g001-subnet-market/README.md)。游戏可使用浏览器 Python worker 执行共享内核，或读取由其生成的确定性回放；不得用 JS 独立发明定价、奖励或随机结果。首款 G001 默认先展示五分钟路演（[叙事及数字规范](../docs/60-games/g001-subnet-market/G001-09-pitch.md)）；该静态报告展示无需加载 Python，完整可玩经营才启用 Worker。只读回放及报告展示均不是可操作的实时游戏。所有展示区分 SYNTHETIC、L2/L3 回放与 L1 观测。
 
 ## 实验及 Pages
 

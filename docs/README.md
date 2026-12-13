@@ -23,7 +23,7 @@
 4. [经济红队](20-design/DES-001-threat-model.md)、[样本复杂度](20-design/DES-002-sample-complexity.md)。
 5. [实验协议](40-experiments/EXP-000-protocol.md)、[M1 结果解释](40-experiments/EXP-001-m1-review.md)、[原始完整报告](40-experiments/EXP-001-artifact-experiment-report.md)。
 6. [后续工作](50-roadmap/PLAN-001-milestones.md) 与 [Pages 规划](50-roadmap/PLAN-002-pages.md)。
-7. [多游戏架构决议](20-design/ADR-002-multi-game-pages.md) 与 [模拟游戏需求包](60-games/README.md)。
+7. [多游戏架构决议](20-design/ADR-002-multi-game-pages.md) 与 [模拟游戏需求包](60-games/README.md)；首款 G001 优先阅读 [五分钟路演要求](60-games/g001-subnet-market/G001-09-pitch.md)。
 8. [历轮讨论与失效设计](90-history/HIST-001-discussion-evolution.md)。
 
 ## 维护协议
