@@ -1,6 +1,6 @@
 # Simulation | 模拟程序与游戏
 
-**状态：文档与预留目录；尚未导入程序、游戏或网页。**
+**状态：G001 静态路演、历史实验室和多游戏大厅已实现。原内核独立提供。**
 
 目标是使用 engineering 中唯一机制内核，运行共享 ABS、可复现实验及多个独立模拟游戏。仿真知道潜在能力、成本、价值、攻击联盟，机制和玩家决策界面不得在标准决策时读取隐藏真值。
 
@@ -19,4 +19,4 @@
 
 ## 实验及 Pages
 
-科研固定/自适应对照遵守 [EXP-000](../docs/40-experiments/EXP-000-protocol.md)，玩家干预的游戏记录单列。完整结果见 [EXP-001](../docs/40-experiments/EXP-001-m1-review.md)。多游戏发布规则见 [ADR-002](../docs/20-design/ADR-002-multi-game-pages.md) 及 [PLAN-002](../docs/50-roadmap/PLAN-002-pages.md)。目前不创建部署配置、gh-pages、源码或站点。
+科研固定/自适应对照遵守 [EXP-000](../docs/40-experiments/EXP-000-protocol.md)，玩家干预的游戏记录单列。完整结果见 [EXP-001](../docs/40-experiments/EXP-001-m1-review.md)。多游戏发布规则见 [ADR-002](../docs/20-design/ADR-002-multi-game-pages.md) 及 [PLAN-002](../docs/50-roadmap/PLAN-002-pages.md)。构建、部署和离线彩排见 [站点说明](site/README.md)。

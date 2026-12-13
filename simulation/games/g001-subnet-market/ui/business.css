@@ -1,0 +1,13 @@
+#setup{display:flex;align-items:end;gap:1.5em;flex-wrap:wrap}
+#setup label,#setup input,#setup select{display:block}
+#setup input,#setup select{font:inherit;background:#101722;color:white;border:1px solid #ffffff55;padding:.65em;margin-top:.5em;border-radius:.35em;max-width:100%}
+.game .big{font-size:min(4.7vw,8vh)}
+.game .actions{gap:.5em;flex-wrap:wrap;margin:.7em 0}
+.game .actions button{padding:0 .85em}
+.game aside p{font-size:.9em;color:var(--tone)}
+.game .history{height:9em;display:flex;align-items:flex-end;gap:.8em;margin:1em 0;font:normal .75em var(--mono)}
+.history div{width:10%;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center}
+.history i{display:block;width:75%;margin:.35em 0;background:var(--cyan)}
+.game table{margin:.6em 0}
+@media(max-width:850px),(orientation:portrait){.game .big{font-size:8vw}.game aside{margin-top:1.5em}.game .history{font-size:11px}.game table{font-size:.75em}}
+@media(max-width:850px),(orientation:portrait){.game .history{height:6em}.game aside p{margin:.65em 0}.game .history:empty{display:none}.game aside{margin-top:.75em}.game .actions{margin:.4em 0}#screen[data-scene=sandbox] main{padding-top:1em}}
