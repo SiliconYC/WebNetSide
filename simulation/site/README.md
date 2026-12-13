@@ -11,6 +11,10 @@ python -m http.server 8000 --bind 127.0.0.1 --directory public
 
 ## 发布
 
+[正式大厅](https://siliconyc.github.io/WebNetSide/) · [G001](https://siliconyc.github.io/WebNetSide/games/g001-subnet-market/) · [当前版本与校验清单](https://siliconyc.github.io/WebNetSide/release.json)
+
+首次上线已通过 [Pages 构建](https://github.com/SiliconYC/WebNetSide/actions/runs/49086792033)。gh-pages 的构建由 GitHub Pages 自带流程触发，dev 更新后需另外构建并发布。
+
 从干净的 dev 提交构建。将 public/WebNetSide/ 内的文件作为 gh-pages 分支根目录，以普通快进提交更新，保留 .nojekyll。GitHub Pages 使用该分支根目录。release.json 记录源码 SHA 与逐文件校验值。发布前检查新增、删除与未跟踪文件，只提交构建目录内容。禁止将仓库根、私有经营构建、日志或 Python 环境提交到发布分支。发布后核查 Pages 构建结果、两个入口和版本清单。
 
 ## 本地经营实验版
