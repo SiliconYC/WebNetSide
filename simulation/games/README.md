@@ -6,4 +6,4 @@
 |---|---|---|
 | G001 | [g001-subnet-market](g001-subnet-market/README.md) | [切片子网经营实验室](../../docs/60-games/g001-subnet-market/README.md) |
 
-后续游戏可不同技术表现，但必须复用适用机制或清楚标记不适用；独立构建输出交给 simulation/site 汇总为 games/<slug>/。当前均未实现。
+后续游戏可不同技术表现，但必须复用适用机制或清楚标记不适用；独立构建输出交给 simulation/site 汇总为 games/<slug>/。G001 已实现路演与历史实验室。
