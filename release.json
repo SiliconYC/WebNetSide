@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source": "6dd177cd98e3a81d99bfe1c253043c7f21899467",
+  "source": "c1a5396e1f162eb8e9dfdd4c2702d488ffdbbe64",
   "sha256": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "catalog.json": "87f6e67e1d979cf5674ad070a4313ebb13390b4d1dd477e20448fc587645dd01",
@@ -14,6 +14,6 @@
     "games/g001-subnet-market/stage.css": "5c211365ffe99b9169a4ff2f560974983683f600929e554411d6343fe1502cf2",
     "games/g001-subnet-market/stage.js": "d037509235423467fca71145fb8e7f8b6226e98855ed711eaf3a92d2a94ca02f",
     "hall.css": "23c8378fb8950fd60227bffec98d65b3f0341d7bdc59483bdb50670184d4a7b8",
-    "index.html": "81fa73f3663a37b46000b98b57a7147f519a78ead0beda1a965a323fdc526c80"
+    "index.html": "cc4e7eef2a0b002d97072fb594807a8d93ad0f0c6c74f9f31b8d60603dad35a4"
   }
 }
